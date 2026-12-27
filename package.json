@@ -1,0 +1,10 @@
+{
+  "name": "zezo-almoraeb-alasly",
+  "version": "1.0.0",
+  "description": "Zezo Almoraeb Alasly Bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
